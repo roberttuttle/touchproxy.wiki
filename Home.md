@@ -1,6 +1,6 @@
 ###Overview
 
-![](images/touchproxy-wiki-1.png)
+![](https://github.com/frog-opensource/touchproxy/wiki/images/touchproxy-wiki-1.png)
 
 1. Toggle TouchProxy service on/off (TUIO client / OSC receiver UDP socket listener) 
 2. Set TUIO client / OSC receiver UDP socket listener port value (3333 is standard TUIO port) 
@@ -23,12 +23,12 @@
 
 
 ###Primary display target selected and displayed in calibration panel
-![](images/touchproxy-wiki-2.png)
+![](https://github.com/frog-opensource/touchproxy/wiki/images/touchproxy-wiki-2.png)
 
 
 ###Virtual display target selected and displayed in calibration panel (primary is highlighted for orientation and order reference)
-![](images/touchproxy-wiki-3.png)
+![](https://github.com/frog-opensource/touchproxy/wiki/images/touchproxy-wiki-3.png)
 
 
 ###Hosted network service status and configuration info on hover
-![](images/touchproxy-wiki-4.png)
+![](https://github.com/frog-opensource/touchproxy/wiki/images/touchproxy-wiki-4.png)
